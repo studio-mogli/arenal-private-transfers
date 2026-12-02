@@ -1,0 +1,1357 @@
+<!--
+==========================================================================
+  Engineered by Studio Mogli — https://studiomogli.com
+  Project: ARENAL PRIVATE TRANSFERS COSTA RICA (Roberto Murillo)
+==========================================================================
+-->
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Studio Mogli" />
+  <meta name="theme-color" content="#121A20" />
+
+  <title>ARENAL PRIVATE TRANSFERS COSTA RICA | Roberto Murillo · La Fortuna</title>
+  <meta name="description" content="5.0-star private airport transfers between San José (SJO), Liberia (LIR) and La Fortuna, plus Rio Celeste & Arenal Volcano private tours with Roberto Murillo." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ARENAL PRIVATE TRANSFERS COSTA RICA | Roberto Murillo" />
+  <meta property="og:description" content="5.0 ★ (31 Google Reviews). Private SJO & LIR airport transfers, Rio Celeste tours, and multi-day rides around La Fortuna." />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_CR" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            mist: '#F4F8FA',
+            basalt: {
+              DEFAULT: '#121A20',
+              deep: '#0D1318',
+              slate: '#1E293B'
+            },
+            celeste: {
+              DEFAULT: '#0891B2',
+              vivid: '#06B6D4',
+              tint: '#ECFEFF',
+              dark: '#0E7490'
+            },
+            terracotta: '#D97706',
+            whatsapp: {
+              DEFAULT: '#16A34A',
+              hover: '#15803D'
+            }
+          },
+          fontFamily: {
+            display: ['"Sora"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif']
+          },
+          boxShadow: {
+            card: '0 10px 30px -12px rgba(18, 26, 32, 0.08)',
+            elevated: '0 24px 60px -16px rgba(18, 26, 32, 0.16)',
+            sheet: '0 28px 70px -14px rgba(18, 26, 32, 0.36)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    .media-protected,
+    .media-protected img {
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    #sm-overlay-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(18, 26, 32, 0.62);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      opacity: 0;
+      pointer-events: none;
+      visibility: hidden;
+      transition: opacity 0.24s ease, visibility 0.24s ease;
+    }
+
+    #sm-overlay-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+      visibility: visible;
+    }
+
+    .sm-portal-sheet {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1000;
+      max-height: 85vh;
+      overflow-y: auto;
+      border-top-left-radius: 1.5rem;
+      border-top-right-radius: 1.5rem;
+      padding-bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+      transform: translateY(105%);
+      opacity: 0;
+      pointer-events: none;
+      visibility: hidden;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease, visibility 0.22s ease;
+      will-change: transform, opacity;
+    }
+
+    .sm-portal-sheet.is-open {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+      visibility: visible;
+    }
+
+    @media (min-width: 768px) {
+      .sm-portal-sheet {
+        top: 50%;
+        left: 50%;
+        right: auto;
+        bottom: auto;
+        width: calc(100% - 2rem);
+        max-width: 460px;
+        max-height: 86vh;
+        border-radius: 1.25rem;
+        padding-bottom: 1.5rem;
+        transform: translate(-50%, -46%) scale(0.96);
+      }
+
+      .sm-portal-sheet.is-open {
+        transform: translate(-50%, -50%) scale(1);
+      }
+    }
+
+    .picker-trigger[aria-expanded="true"] {
+      border-color: #0891B2;
+      background-color: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.18);
+    }
+
+    .picker-trigger[aria-expanded="true"] .picker-chevron {
+      transform: rotate(180deg);
+    }
+
+    .sticky-safe {
+      padding-bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+    }
+
+    @keyframes livePulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+
+    .animate-live-dot {
+      animation: livePulse 2s infinite;
+    }
+  </style>
+</head>
+
+<body class="bg-mist text-basalt font-sans antialiased selection:bg-celeste/20 selection:text-basalt overflow-x-hidden">
+  <!-- 1. Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-[68px] sm:h-[76px] flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 min-w-0 group focus:outline-none focus-visible:ring-2 focus-visible:ring-celeste rounded-lg">
+        <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-basalt text-celeste-vivid flex items-center justify-center shrink-0 shadow-sm">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 19l6.5-11 3.5 5 2.5-3.5L21 19H3z" />
+            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span class="flex flex-col leading-tight min-w-0">
+          <span class="font-display font-extrabold text-[12px] sm:text-[14px] tracking-tight text-basalt truncate">ARENAL PRIVATE TRANSFERS</span>
+          <span class="text-[11px] sm:text-xs font-medium text-celeste truncate" data-i18n="nav_sub">La Fortuna · Costa Rica</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-basalt-slate" aria-label="Primary">
+        <a href="#routes" data-i18n="nav_routes" class="hover:text-celeste transition-colors">Routes</a>
+        <a href="#experiences" data-i18n="nav_experiences" class="hover:text-celeste transition-colors">Experiences</a>
+        <a href="#host" data-i18n="nav_host" class="hover:text-celeste transition-colors">Meet Roberto</a>
+        <a href="#reviews" data-i18n="nav_reviews" class="hover:text-celeste transition-colors">Reviews (5.0★)</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+        <div class="inline-flex items-center bg-mist border border-slate-200 rounded-full p-[3px]" role="group" aria-label="Language switcher">
+          <button type="button" id="btn-lang-en" onclick="ArenalApp.setLanguage('en', true)" aria-pressed="true" class="px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-bold tracking-wide transition-colors bg-basalt text-white">EN</button>
+          <button type="button" id="btn-lang-es" onclick="ArenalApp.setLanguage('es', true)" aria-pressed="false" class="px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-bold tracking-wide transition-colors text-basalt-slate hover:text-basalt">ES</button>
+        </div>
+
+        <a href="https://wa.me/50683560364" data-wa-type="general" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 bg-whatsapp hover:bg-whatsapp-hover active:scale-[0.98] text-white text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-2.5 rounded-full shadow-md shadow-whatsapp/25 transition">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+          </svg>
+          <span data-i18n="nav_cta">Book Now</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Asymmetric Split Hero -->
+    <section id="top" class="relative z-10 pt-7 pb-10 sm:pt-10 lg:pt-14 lg:pb-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <!-- Left Column (7 cols) -->
+        <div class="lg:col-span-7">
+          <a href="https://maps.app.goo.gl/5FEFAUQyzUon88GC9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:bg-celeste-tint border border-slate-200 hover:border-celeste/40 rounded-full px-3.5 py-1.5 shadow-sm mb-5 transition">
+            <span class="text-terracotta text-xs sm:text-sm tracking-tight" aria-hidden="true">★★★★★</span>
+            <span class="text-xs font-bold text-basalt" data-i18n="hero_badge">5.0 · 31 Verified Google Reviews · La Fortuna</span>
+          </a>
+
+          <h1 class="font-display font-extrabold text-[30px] sm:text-[42px] lg:text-[46px] text-basalt leading-[1.12] tracking-tight mb-4" data-i18n="hero_h1">
+            Private Transfers &amp; Tours Around <span class="text-celeste">Arenal Volcano</span>
+          </h1>
+
+          <p class="text-[15px] sm:text-[17px] text-basalt-slate/85 leading-relaxed max-w-xl mb-6" data-i18n="hero_sub">
+            Door-to-door SJO airport pickups, Rio Celeste excursions, and reliable multi-day rides around La Fortuna with <strong class="text-basalt font-semibold">Roberto Murillo</strong>.
+          </p>
+
+          <!-- Interactive Quick-Quote Card -->
+          <div class="bg-white rounded-3xl border border-slate-200/90 shadow-elevated overflow-hidden">
+            <div class="h-1.5 bg-gradient-to-r from-celeste via-celeste-vivid to-celeste"></div>
+            <div class="p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <div>
+                  <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-celeste" data-i18n="quote_eyebrow">Direct With Roberto</p>
+                  <h2 class="font-display font-bold text-lg sm:text-xl text-basalt mt-0.5" data-i18n="quote_title">Quick Transfer Quote</h2>
+                </div>
+                <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-whatsapp bg-whatsapp/10 px-2.5 py-1 rounded-full shrink-0">
+                  <span class="w-1.5 h-1.5 rounded-full bg-whatsapp animate-live-dot"></span>
+                  <span data-i18n="quote_hours_pill">5AM – 8PM</span>
+                </span>
+              </div>
+
+              <form id="quick-quote-form" class="space-y-3.5">
+                <!-- Route Picker Trigger -->
+                <div>
+                  <span id="label-route" class="block text-[11px] font-bold uppercase tracking-[0.1em] text-basalt-slate/70 mb-1.5" data-i18n="quote_route_label">Route / Service</span>
+                  <button
+                    type="button"
+                    id="trigger-route"
+                    aria-haspopup="dialog"
+                    aria-expanded="false"
+                    aria-controls="sm-route-sheet"
+                    aria-labelledby="label-route trigger-route"
+                    onclick="ArenalApp.openPicker('route')"
+                    class="picker-trigger w-full flex items-center justify-between gap-2.5 bg-mist hover:bg-white border border-slate-200 hover:border-celeste rounded-2xl px-3.5 py-3 text-left transition"
+                  >
+                    <span class="flex items-center gap-2.5 min-w-0 flex-1">
+                      <span id="route-display-code" class="bg-basalt text-celeste-vivid text-[10px] font-bold tracking-wider px-2 py-0.5 rounded-md shrink-0">SJO</span>
+                      <span id="route-display-text" class="text-sm font-semibold text-basalt truncate">SJO Airport ↔ La Fortuna</span>
+                    </span>
+                    <svg class="picker-chevron w-4 h-4 text-celeste shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/>
+                    </svg>
+                  </button>
+                </div>
+
+                <!-- Passengers + Date Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <span id="label-pax" class="block text-[11px] font-bold uppercase tracking-[0.1em] text-basalt-slate/70 mb-1.5" data-i18n="quote_pax_label">Passengers</span>
+                    <button
+                      type="button"
+                      id="trigger-pax"
+                      aria-haspopup="dialog"
+                      aria-expanded="false"
+                      aria-controls="sm-pax-sheet"
+                      aria-labelledby="label-pax trigger-pax"
+                      onclick="ArenalApp.openPicker('pax')"
+                      class="picker-trigger w-full flex items-center justify-between gap-2 bg-mist hover:bg-white border border-slate-200 hover:border-celeste rounded-2xl px-3.5 py-3 text-left transition"
+                    >
+                      <span id="pax-display-text" class="text-sm font-semibold text-basalt truncate">2 Passengers</span>
+                      <svg class="picker-chevron w-4 h-4 text-celeste shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/>
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div>
+                    <span id="label-date" class="block text-[11px] font-bold uppercase tracking-[0.1em] text-basalt-slate/70 mb-1.5" data-i18n="quote_date_label">Date (Optional)</span>
+                    <button
+                      type="button"
+                      id="trigger-date"
+                      aria-haspopup="dialog"
+                      aria-expanded="false"
+                      aria-controls="sm-date-sheet"
+                      aria-labelledby="label-date trigger-date"
+                      onclick="ArenalApp.openPicker('date')"
+                      class="picker-trigger w-full flex items-center justify-between gap-2 bg-mist hover:bg-white border border-slate-200 hover:border-celeste rounded-2xl px-3.5 py-3 text-left transition"
+                    >
+                      <span id="date-display-text" class="text-sm font-semibold text-basalt-slate/80 truncate">Any date / Flexible</span>
+                      <svg class="w-4 h-4 text-celeste shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <button type="submit" class="w-full inline-flex items-center justify-center gap-2.5 bg-whatsapp hover:bg-whatsapp-hover active:scale-[0.99] text-white text-[15px] font-bold py-3.5 px-5 rounded-2xl shadow-lg shadow-whatsapp/30 transition">
+                  <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+                  </svg>
+                  <span data-i18n="quote_cta">Get Instant Quote on WhatsApp</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column (5 cols): Tall Framed Visual Showcase -->
+        <div class="lg:col-span-5">
+          <div class="relative pb-10 sm:pb-12 lg:pb-8">
+            <div class="media-protected relative rounded-3xl overflow-hidden shadow-elevated border border-white/80 aspect-[4/5] sm:aspect-[16/11] lg:aspect-[4/5] bg-basalt" data-media-guard>
+              <img
+                src="road-1.jpg"
+                alt="Arenal Volcano view from La Fortuna"
+                draggable="false"
+                oncontextmenu="return false;"
+                onerror="this.src='https://placehold.co/800x1000/121A20/06B6D4?text=Arenal+Volcano'"
+                class="w-full h-full object-cover object-[50%_38%]"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-basalt/80 via-basalt/15 to-transparent pointer-events-none"></div>
+
+              <!-- Floating Status Pill -->
+              <div class="absolute top-4 left-4 bg-basalt/85 backdrop-blur-md border border-white/15 text-white text-[11px] font-semibold px-3.5 py-1.5 rounded-full inline-flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-celeste-vivid"></span>
+                <span data-i18n="hero_pill_hours">Pura Vida · 5:00 AM – 8:00 PM</span>
+              </div>
+
+              <!-- Bottom Gradient Badge -->
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-celeste-vivid" data-i18n="hero_img_eyebrow">Private Local Driver</p>
+                <p class="font-display font-bold text-lg sm:text-xl leading-snug mt-0.5" data-i18n="hero_img_title">Arenal Volcano · La Fortuna</p>
+              </div>
+            </div>
+
+            <!-- Floating Inset Card (nature-3.jpg) -->
+            <div class="media-protected absolute -bottom-1 right-3 sm:right-5 w-[225px] sm:w-[250px] bg-white rounded-2xl p-2 shadow-elevated border border-slate-200/90 flex items-center gap-3" data-media-guard>
+              <img
+                src="nature-3.jpg"
+                alt="Rio Celeste Waterfall Costa Rica"
+                draggable="false"
+                oncontextmenu="return false;"
+                onerror="this.src='https://placehold.co/160x160/0891B2/FFFFFF?text=Rio+Celeste'"
+                class="w-16 h-16 rounded-xl object-cover shrink-0"
+              />
+              <div class="min-w-0 pr-1">
+                <p class="text-[10px] font-bold uppercase tracking-wider text-celeste" data-i18n="inset_tag">Day Tours</p>
+                <p class="font-display font-bold text-xs sm:text-[13px] text-basalt leading-snug mt-0.5" data-i18n="inset_title">Rio Celeste &amp; Private Excursions</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Compact Trust Strip -->
+    <section class="py-4 sm:py-6">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <a href="https://maps.app.goo.gl/5FEFAUQyzUon88GC9" target="_blank" rel="noopener noreferrer" class="bg-white border border-slate-200/80 hover:border-celeste/50 rounded-2xl px-4 py-3.5 shadow-card flex items-center gap-3 transition">
+            <span class="w-9 h-9 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </span>
+            <span class="text-xs sm:text-[13px] font-bold text-basalt leading-snug" data-i18n="trust_1">5.0 ★ Rated on Google (31 Reviews)</span>
+          </a>
+
+          <div class="bg-white border border-slate-200/80 rounded-2xl px-4 py-3.5 shadow-card flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-celeste-tint text-celeste flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </span>
+            <span class="text-xs sm:text-[13px] font-bold text-basalt leading-snug" data-i18n="trust_2">Clean A/C Private Vehicle</span>
+          </div>
+
+          <div class="bg-white border border-slate-200/80 rounded-2xl px-4 py-3.5 shadow-card flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-celeste-tint text-celeste flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+            </span>
+            <span class="text-xs sm:text-[13px] font-bold text-basalt leading-snug" data-i18n="trust_3">Flexible Comfort &amp; Scenic Stops</span>
+          </div>
+
+          <a href="https://wa.me/50683560364" data-wa-type="general" target="_blank" rel="noopener noreferrer" class="bg-white border border-slate-200/80 hover:border-whatsapp/50 rounded-2xl px-4 py-3.5 shadow-card flex items-center gap-3 transition">
+            <span class="w-9 h-9 rounded-xl bg-whatsapp/10 text-whatsapp flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2z"/></svg>
+            </span>
+            <span class="text-xs sm:text-[13px] font-bold text-basalt leading-snug" data-i18n="trust_4">Direct WhatsApp with Roberto</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Signature Routes & Transfers Section (2x2 Grid) -->
+    <section id="routes" class="py-12 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-8 sm:mb-10">
+          <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-celeste" data-i18n="routes_eyebrow">Airport &amp; Regional Transfers</p>
+          <h2 class="font-display font-extrabold text-[26px] sm:text-[34px] text-basalt leading-tight mt-1.5" data-i18n="routes_title">Signature Routes &amp; Private Rides</h2>
+          <p class="text-sm sm:text-[15px] text-basalt-slate/80 mt-2.5 leading-relaxed" data-i18n="routes_sub">
+            Private, unhurried door-to-door transportation between Costa Rica's international airports, La Fortuna, and top natural destinations.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+          <!-- Card 1: SJO (Most Popular) -->
+          <article class="relative bg-white border-2 border-celeste rounded-3xl p-6 shadow-elevated flex flex-col justify-between">
+            <span class="absolute -top-3 right-5 bg-celeste text-white text-[10px] font-bold uppercase tracking-[0.14em] px-3 py-1 rounded-full" data-i18n="r1_badge">Most Popular</span>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3.5">
+                <span class="bg-basalt text-celeste-vivid text-[11px] font-bold tracking-wider px-3 py-1 rounded-full">SJO ↔ LA FORTUNA</span>
+                <span class="text-xs font-semibold text-basalt-slate bg-mist border border-slate-200 px-3 py-1 rounded-full" data-i18n="r1_time">~2.5 – 3 hrs</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-basalt" data-i18n="r1_title">San José Airport (SJO) ↔ La Fortuna</h3>
+              <p class="text-sm text-basalt-slate/80 mt-2 leading-relaxed" data-i18n="r1_desc">
+                Round-trip or one-way private pickup with flight monitoring and flexible comfort, coffee, or scenic photo stops along the way.
+              </p>
+            </div>
+            <a href="https://wa.me/50683560364" data-wa-type="route" data-wa-key="sjo" target="_blank" rel="noopener noreferrer" class="mt-6 w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsapp-hover active:scale-[0.99] text-white text-sm font-bold py-3.5 px-4 rounded-2xl transition">
+              <span data-i18n="route_cta">Quote This Route on WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 2: LIR -->
+          <article class="bg-white border border-slate-200/90 hover:border-celeste/60 rounded-3xl p-6 shadow-card flex flex-col justify-between transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3.5">
+                <span class="bg-basalt text-celeste-vivid text-[11px] font-bold tracking-wider px-3 py-1 rounded-full">LIR ↔ LA FORTUNA</span>
+                <span class="text-xs font-semibold text-basalt-slate bg-mist border border-slate-200 px-3 py-1 rounded-full" data-i18n="r2_time">~2.5 – 3 hrs</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-basalt" data-i18n="r2_title">Liberia Airport (LIR) ↔ La Fortuna</h3>
+              <p class="text-sm text-basalt-slate/80 mt-2 leading-relaxed" data-i18n="r2_desc">
+                Scenic Lake Arenal private transfer straight from Guanacaste Airport to your hotel, resort, or Airbnb in La Fortuna.
+              </p>
+            </div>
+            <a href="https://wa.me/50683560364" data-wa-type="route" data-wa-key="lir" target="_blank" rel="noopener noreferrer" class="mt-6 w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsapp-hover active:scale-[0.99] text-white text-sm font-bold py-3.5 px-4 rounded-2xl transition">
+              <span data-i18n="route_cta">Quote This Route on WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 3: Rio Celeste & Volcano Tours -->
+          <article class="bg-white border border-slate-200/90 hover:border-celeste/60 rounded-3xl p-6 shadow-card flex flex-col justify-between transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3.5">
+                <span class="bg-celeste-tint text-celeste-dark text-[11px] font-bold tracking-wider px-3 py-1 rounded-full" data-i18n="r3_tag">PRIVATE EXCURSIONS</span>
+                <span class="text-xs font-semibold text-basalt-slate bg-mist border border-slate-200 px-3 py-1 rounded-full" data-i18n="r3_time">Flexible Pace</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-basalt" data-i18n="r3_title">Rio Celeste &amp; Volcano Tours</h3>
+              <p class="text-sm text-basalt-slate/80 mt-2 leading-relaxed" data-i18n="r3_desc">
+                Private day rides to Rio Celeste, Arenal viewpoints, natural hot springs, and hanging bridges—explore entirely at your own pace.
+              </p>
+            </div>
+            <a href="https://wa.me/50683560364" data-wa-type="route" data-wa-key="rio" target="_blank" rel="noopener noreferrer" class="mt-6 w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsapp-hover active:scale-[0.99] text-white text-sm font-bold py-3.5 px-4 rounded-2xl transition">
+              <span data-i18n="route_cta">Quote This Route on WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 4: Multi-Day La Fortuna & Beaches -->
+          <article class="bg-white border border-slate-200/90 hover:border-celeste/60 rounded-3xl p-6 shadow-card flex flex-col justify-between transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3.5">
+                <span class="bg-celeste-tint text-celeste-dark text-[11px] font-bold tracking-wider px-3 py-1 rounded-full" data-i18n="r4_tag">MULTI-DAY DRIVER</span>
+                <span class="text-xs font-semibold text-basalt-slate bg-mist border border-slate-200 px-3 py-1 rounded-full" data-i18n="r4_time">Custom Schedule</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-basalt" data-i18n="r4_title">Multi-Day La Fortuna &amp; Beaches</h3>
+              <p class="text-sm text-basalt-slate/80 mt-2 leading-relaxed" data-i18n="r4_desc">
+                Book Roberto as your dedicated local driver for town rides, restaurants, mountains, and Pacific or Caribbean beach transfers.
+              </p>
+            </div>
+            <a href="https://wa.me/50683560364" data-wa-type="route" data-wa-key="multi" target="_blank" rel="noopener noreferrer" class="mt-6 w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsapp-hover active:scale-[0.99] text-white text-sm font-bold py-3.5 px-4 rounded-2xl transition">
+              <span data-i18n="route_cta">Quote This Route on WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Full-Bleed Visual Experience Showcase (3-Photo Asymmetric Layout) -->
+    <section id="experiences" class="py-10 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
+        <!-- Large Wide Banner (nature-3.jpg) -->
+        <div class="media-protected relative rounded-3xl overflow-hidden shadow-elevated min-h-[340px] sm:min-h-[390px] flex items-end bg-basalt" data-media-guard>
+          <img
+            src="nature-3.jpg"
+            alt="Rio Celeste turquoise river in Costa Rica"
+            draggable="false"
+            oncontextmenu="return false;"
+            onerror="this.src='https://placehold.co/1200x600/0891B2/FFFFFF?text=Rio+Celeste+Costa+Rica'"
+            class="absolute inset-0 w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-basalt/90 via-basalt/45 to-basalt/15 pointer-events-none"></div>
+
+          <div class="relative z-10 p-6 sm:p-10 max-w-2xl text-white">
+            <span class="inline-flex items-center gap-1.5 bg-celeste/90 text-white text-[11px] font-bold uppercase tracking-[0.15em] px-3 py-1 rounded-full mb-3" data-i18n="exp_banner_tag">More Than an Airport Ride</span>
+            <h2 class="font-display font-extrabold text-[24px] sm:text-[34px] leading-tight" data-i18n="exp_banner_title">
+              Rio Celeste, Mountains, Beaches &amp; Volcanoes — Explore Costa Rica Without Rush
+            </h2>
+            <p class="text-sm sm:text-[15px] text-white/85 mt-2.5 leading-relaxed" data-i18n="exp_banner_desc">
+              Skip crowded tour buses. Travel privately on your own schedule with a trusted local driver who knows the best stops and viewpoints.
+            </p>
+            <a href="https://wa.me/50683560364" data-wa-type="route" data-wa-key="rio" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-2 bg-whatsapp hover:bg-whatsapp-hover active:scale-[0.98] text-white text-sm font-bold px-5 py-3.5 rounded-2xl shadow-lg shadow-whatsapp/30 transition">
+              <span data-i18n="exp_banner_cta">Plan Your Private Tour on WhatsApp →</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Two Side-by-Side Scenic Cards (nature-2.jpg & nature-1.jpg) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="media-protected relative rounded-3xl overflow-hidden shadow-card min-h-[260px] sm:min-h-[290px] flex items-end bg-basalt group" data-media-guard>
+            <img
+              src="nature-2.jpg"
+              alt="Scenic Costa Rica mountain highlands"
+              draggable="false"
+              oncontextmenu="return false;"
+              onerror="this.src='https://placehold.co/800x500/1E293B/FFFFFF?text=Scenic+Highlands'"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-basalt/85 via-basalt/30 to-transparent pointer-events-none"></div>
+            <div class="relative z-10 p-6 text-white">
+              <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-celeste-vivid" data-i18n="exp_c1_tag">SJO &amp; Highlands Corridor</p>
+              <h3 class="font-display font-bold text-lg sm:text-xl leading-snug mt-1" data-i18n="exp_c1_title">Flexible Comfort &amp; Photo Stops Along Every Drive</h3>
+            </div>
+          </article>
+
+          <article class="media-protected relative rounded-3xl overflow-hidden shadow-card min-h-[260px] sm:min-h-[290px] flex items-end bg-basalt group" data-media-guard>
+            <img
+              src="nature-1.jpg"
+              alt="Costa Rica mountains and green valley views"
+              draggable="false"
+              oncontextmenu="return false;"
+              onerror="this.src='https://placehold.co/800x500/121A20/FFFFFF?text=Custom+Itineraries'"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-basalt/85 via-basalt/30 to-transparent pointer-events-none"></div>
+            <div class="relative z-10 p-6 text-white">
+              <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-celeste-vivid" data-i18n="exp_c2_tag">Custom Multi-Day Rides</p>
+              <h3 class="font-display font-bold text-lg sm:text-xl leading-snug mt-1" data-i18n="exp_c2_title">Mountains, Hidden Miradores &amp; Multi-Day Itineraries</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Meet Your Local Host (Volcanic Basalt Dark Section) -->
+    <section id="host" class="py-10 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="bg-basalt text-white rounded-3xl p-6 sm:p-10 lg:p-12 shadow-elevated grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <!-- Left: Portrait Frame (host.jpg) -->
+          <div class="lg:col-span-5">
+            <div class="media-protected relative rounded-2xl overflow-hidden border border-white/15 aspect-[4/4] sm:aspect-[4/3] lg:aspect-[4/4] bg-basalt-slate" data-media-guard>
+              <img
+                src="host.jpg"
+                alt="Roberto Murillo at Rio Celeste Waterfall"
+                draggable="false"
+                oncontextmenu="return false;"
+                onerror="this.src='https://placehold.co/600x600/1E293B/06B6D4?text=Roberto+Murillo'"
+                class="w-full h-full object-cover object-top"
+              />
+              <div class="absolute bottom-3 left-3 right-3 bg-basalt/85 backdrop-blur-md border border-white/15 rounded-xl px-3.5 py-2.5 flex items-center justify-between gap-2">
+                <div>
+                  <p class="font-display font-bold text-sm text-white">Roberto Murillo</p>
+                  <p class="text-[11px] text-celeste-vivid font-medium" data-i18n="host_loc_badge">Verified Local Host · La Fortuna</p>
+                </div>
+                <span class="text-terracotta text-xs font-bold shrink-0">5.0 ★</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Authentic Story & Direct Links -->
+          <div class="lg:col-span-7">
+            <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-celeste-vivid" data-i18n="host_eyebrow">Meet Your Local Host</p>
+            <h2 class="font-display font-extrabold text-[26px] sm:text-[34px] leading-tight mt-2" data-i18n="host_title">
+              Why Travelers Book Roberto 7–8+ Times Across Their Stay
+            </h2>
+            <p class="text-sm sm:text-[15px] text-white/80 leading-relaxed mt-4" data-i18n="host_p1">
+              Based right in La Fortuna, Roberto Murillo treats every airport pickup and day trip with genuine Costa Rican <em>Pura Vida</em> hospitality. Guests consistently highlight his spotless air-conditioned vehicle, punctual arrivals, and calm, safe driving on mountain roads.
+            </p>
+            <p class="text-sm sm:text-[15px] text-white/80 leading-relaxed mt-3" data-i18n="host_p2">
+              Need a quick coffee stop on the drive from San José, honest local restaurant recommendations around Arenal, or effortless WhatsApp coordination for your entire week? You communicate directly with Roberto from landing to departure.
+            </p>
+
+            <div class="flex flex-wrap gap-3 mt-7">
+              <a href="https://wa.me/50683560364" data-wa-type="general" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsapp-hover active:scale-[0.98] text-white text-sm font-bold px-5 py-3.5 rounded-2xl shadow-lg shadow-whatsapp/30 transition" data-i18n="host_cta_wa">
+                Message Roberto on WhatsApp →
+              </a>
+              <a href="https://maps.app.goo.gl/5FEFAUQyzUon88GC9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/15 text-white text-sm font-semibold px-4 py-3.5 rounded-2xl transition" data-i18n="host_cta_maps">
+                Google Maps ↗
+              </a>
+              <a href="https://www.facebook.com/share/1EwkXzBb7Q/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/15 text-white text-sm font-semibold px-4 py-3.5 rounded-2xl transition" data-i18n="host_cta_fb">
+                Facebook ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Traveler Feedback Section -->
+    <section id="reviews" class="py-12 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <div class="inline-flex items-center gap-2">
+              <span class="text-terracotta text-sm tracking-tight" aria-hidden="true">★★★★★</span>
+              <span class="text-[11px] font-bold uppercase tracking-[0.18em] text-celeste" data-i18n="rev_eyebrow">5.0 ★ · 31 Google Reviews</span>
+            </div>
+            <h2 class="font-display font-extrabold text-[26px] sm:text-[34px] text-basalt leading-tight mt-1.5" data-i18n="rev_title">What Travelers Say About Roberto</h2>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+          <article class="bg-white border border-slate-200/90 rounded-3xl p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3.5">
+                <span class="text-terracotta text-sm" aria-label="5 stars">★★★★★</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-celeste-dark bg-celeste-tint px-2.5 py-1 rounded-full" data-i18n="rev1_tag">SJO ↔ La Fortuna</span>
+              </div>
+              <p class="text-sm sm:text-[15px] text-basalt leading-relaxed font-medium" data-i18n="rev1_text">
+                "Booked Roberto for our round-trip airport transfers between San José (SJO) and La Fortuna. Always punctual, super smooth mountain drive, and happy to make flexible comfort stops whenever we needed."
+              </p>
+            </div>
+            <p class="text-xs font-semibold text-basalt-slate/65 mt-5 pt-3.5 border-t border-slate-100" data-i18n="rev_verified">Verified Google Review Highlight</p>
+          </article>
+
+          <article class="bg-white border border-slate-200/90 rounded-3xl p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3.5">
+                <span class="text-terracotta text-sm" aria-label="5 stars">★★★★★</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-celeste-dark bg-celeste-tint px-2.5 py-1 rounded-full" data-i18n="rev2_tag">7–8+ Repeat Rides</span>
+              </div>
+              <p class="text-sm sm:text-[15px] text-basalt leading-relaxed font-medium" data-i18n="rev2_text">
+                "We used Roberto's service 7 to 8 times during our stay in La Fortuna. Spotless car, friendly WhatsApp communication, and safe, reliable pickups every single day of our vacation."
+              </p>
+            </div>
+            <p class="text-xs font-semibold text-basalt-slate/65 mt-5 pt-3.5 border-t border-slate-100" data-i18n="rev_verified">Verified Google Review Highlight</p>
+          </article>
+
+          <article class="bg-white border border-slate-200/90 rounded-3xl p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3.5">
+                <span class="text-terracotta text-sm" aria-label="5 stars">★★★★★</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-celeste-dark bg-celeste-tint px-2.5 py-1 rounded-full" data-i18n="rev3_tag">Local Insider</span>
+              </div>
+              <p class="text-sm sm:text-[15px] text-basalt leading-relaxed font-medium" data-i18n="rev3_text">
+                "Beyond getting us around Arenal safely, Roberto shared amazing local restaurant recommendations and tips that turned our rides into a genuine Pura Vida experience."
+              </p>
+            </div>
+            <p class="text-xs font-semibold text-basalt-slate/65 mt-5 pt-3.5 border-t border-slate-100" data-i18n="rev_verified">Verified Google Review Highlight</p>
+          </article>
+        </div>
+
+        <div class="mt-8 text-center">
+          <a href="https://maps.app.goo.gl/5FEFAUQyzUon88GC9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-celeste hover:text-basalt transition-colors" data-i18n="rev_all_link">
+            Read all 31 five-star reviews on Google Maps →
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Clean Footer (#0D1318) -->
+  <footer class="bg-basalt-deep text-white pt-14 pb-28 md:pb-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/10">
+        <div class="md:col-span-6">
+          <p class="font-display font-extrabold text-base tracking-tight text-white">ARENAL PRIVATE TRANSFERS COSTA RICA</p>
+          <p class="text-xs font-semibold text-celeste-vivid mt-1" data-i18n="footer_host">Operated by Roberto Murillo · La Fortuna</p>
+          <p class="text-sm text-white/70 mt-4 leading-relaxed max-w-md" data-i18n="footer_about">
+            Private airport transfers from San José (SJO) &amp; Liberia (LIR), Rio Celeste tours, and reliable local transportation around Arenal Volcano.
+          </p>
+        </div>
+
+        <div class="md:col-span-6 space-y-2.5 text-sm text-white/80">
+          <p><strong class="text-white" data-i18n="footer_addr_label">Base:</strong> Diagonal 301 / Serenity Spa, La Fortuna, Alajuela 21007, Costa Rica</p>
+          <p><strong class="text-white" data-i18n="footer_hours_label">Hours:</strong> <span data-i18n="footer_hours_val">Mon–Sun · 5:00 AM – 8:00 PM</span></p>
+          <p>
+            <strong class="text-white" data-i18n="footer_phone_label">Phone / WhatsApp:</strong>
+            <a href="tel:+50683560364" class="text-celeste-vivid hover:underline font-semibold">+506 8356 0364</a>
+          </p>
+          <p>
+            <strong class="text-white">Email:</strong>
+            <a href="mailto:roberthmatrix78@gmail.com" class="hover:text-celeste-vivid transition-colors">roberthmatrix78@gmail.com</a>
+          </p>
+          <div class="flex flex-wrap gap-4 pt-2 text-xs font-bold">
+            <a href="https://maps.app.goo.gl/5FEFAUQyzUon88GC9" target="_blank" rel="noopener noreferrer" class="text-celeste-vivid hover:underline">Google Maps ↗</a>
+            <a href="https://www.facebook.com/share/1EwkXzBb7Q/" target="_blank" rel="noopener noreferrer" class="text-celeste-vivid hover:underline">Facebook ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/60 text-center sm:text-left">
+        <p>© <span id="year"></span> ARENAL PRIVATE TRANSFERS COSTA RICA.</p>
+        <a href="https://studiomogli.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-white/70 hover:text-white transition-colors">
+          <span>Engineered by</span>
+          <span class="font-bold text-celeste-vivid">Studio Mogli</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 9. Floating Sticky Mobile Bottom Bar -->
+  <div class="md:hidden fixed inset-x-0 bottom-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 px-4 pt-2.5 sticky-safe shadow-[0_-10px_28px_rgba(18,26,32,0.12)]">
+    <div class="max-w-md mx-auto flex items-center justify-between gap-3">
+      <a href="https://maps.app.goo.gl/5FEFAUQyzUon88GC9" target="_blank" rel="noopener noreferrer" class="flex flex-col shrink-0">
+        <span class="text-xs font-extrabold text-basalt inline-flex items-center gap-1">5.0 <span class="text-terracotta">★</span> · Roberto Murillo</span>
+        <span class="text-[11px] font-medium text-celeste" data-i18n="sticky_sub">La Fortuna · 31 Reviews</span>
+      </a>
+      <a href="https://wa.me/50683560364" data-wa-type="general" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 bg-whatsapp hover:bg-whatsapp-hover active:scale-[0.98] text-white text-sm font-bold px-5 py-2.5 rounded-xl shadow-md shadow-whatsapp/30 transition">
+        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Root-Level Portal Overlays (Direct Children of <body>) -->
+  <div id="sm-overlay-backdrop" aria-hidden="true"></div>
+
+  <!-- Route Picker Sheet -->
+  <div id="sm-route-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title-route" class="sm-portal-sheet bg-white border-t md:border border-slate-200 shadow-sheet p-5 md:p-6">
+    <div class="w-10 h-1 rounded-full bg-slate-200 mx-auto mb-4 md:hidden"></div>
+    <div class="flex items-center justify-between gap-3 pb-3.5 mb-3.5 border-b border-slate-100">
+      <div>
+        <p class="text-[10px] font-bold uppercase tracking-[0.16em] text-celeste" data-i18n="quote_eyebrow">Direct With Roberto</p>
+        <h3 id="sheet-title-route" class="font-display font-bold text-lg text-basalt mt-0.5" data-i18n="quote_route_label">Route / Service</h3>
+      </div>
+      <button type="button" onclick="ArenalApp.closeAllPickers()" aria-label="Close" class="w-9 h-9 rounded-full bg-mist hover:bg-slate-200 text-basalt inline-flex items-center justify-center transition">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="route-options" role="listbox" class="flex flex-col gap-2"></div>
+  </div>
+
+  <!-- Passengers Picker Sheet -->
+  <div id="sm-pax-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title-pax" class="sm-portal-sheet bg-white border-t md:border border-slate-200 shadow-sheet p-5 md:p-6">
+    <div class="w-10 h-1 rounded-full bg-slate-200 mx-auto mb-4 md:hidden"></div>
+    <div class="flex items-center justify-between gap-3 pb-3.5 mb-3.5 border-b border-slate-100">
+      <div>
+        <p class="text-[10px] font-bold uppercase tracking-[0.16em] text-celeste" data-i18n="quote_eyebrow">Direct With Roberto</p>
+        <h3 id="sheet-title-pax" class="font-display font-bold text-lg text-basalt mt-0.5" data-i18n="quote_pax_label">Passengers</h3>
+      </div>
+      <button type="button" onclick="ArenalApp.closeAllPickers()" aria-label="Close" class="w-9 h-9 rounded-full bg-mist hover:bg-slate-200 text-basalt inline-flex items-center justify-center transition">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="pax-options" role="listbox" class="flex flex-col gap-2"></div>
+  </div>
+
+  <!-- Date Picker Sheet (Local-Timezone Mini Calendar) -->
+  <div id="sm-date-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title-date" class="sm-portal-sheet bg-white border-t md:border border-slate-200 shadow-sheet p-5 md:p-6">
+    <div class="w-10 h-1 rounded-full bg-slate-200 mx-auto mb-4 md:hidden"></div>
+    <div class="flex items-center justify-between gap-3 pb-3.5 mb-4 border-b border-slate-100">
+      <div>
+        <p class="text-[10px] font-bold uppercase tracking-[0.16em] text-celeste" data-i18n="quote_eyebrow">Direct With Roberto</p>
+        <h3 id="sheet-title-date" class="font-display font-bold text-lg text-basalt mt-0.5" data-i18n="quote_date_label">Date (Optional)</h3>
+      </div>
+      <button type="button" onclick="ArenalApp.closeAllPickers()" aria-label="Close" class="w-9 h-9 rounded-full bg-mist hover:bg-slate-200 text-basalt inline-flex items-center justify-center transition">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="flex items-center justify-between mb-3">
+      <button type="button" id="cal-prev" onclick="ArenalApp.shiftMonth(-1)" aria-label="Previous month" class="w-9 h-9 rounded-xl bg-mist hover:bg-slate-200 text-basalt inline-flex items-center justify-center transition">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+      </button>
+      <p id="cal-month-label" class="font-display font-bold text-sm sm:text-base text-basalt capitalize"></p>
+      <button type="button" id="cal-next" onclick="ArenalApp.shiftMonth(1)" aria-label="Next month" class="w-9 h-9 rounded-xl bg-mist hover:bg-slate-200 text-basalt inline-flex items-center justify-center transition">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+      </button>
+    </div>
+
+    <div id="cal-weekdays" class="grid grid-cols-7 gap-1 text-center text-[11px] font-bold text-basalt-slate/60 mb-1.5"></div>
+    <div id="cal-days" class="grid grid-cols-7 gap-1"></div>
+
+    <div class="flex items-center justify-between gap-2 mt-4 pt-3.5 border-t border-slate-100">
+      <button type="button" onclick="ArenalApp.clearDate()" class="px-4 py-2 rounded-xl text-xs font-bold text-basalt-slate bg-mist hover:bg-slate-200 transition" data-i18n="cal_clear">Clear</button>
+      <button type="button" onclick="ArenalApp.selectToday()" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-celeste hover:bg-celeste-dark transition" data-i18n="cal_today">Today</button>
+    </div>
+  </div>
+
+  <script>
+    window.ArenalApp = (function () {
+      'use strict';
+
+      const WA_BASE = 'https://wa.me/50683560364';
+      const STORAGE_KEY = 'arenal_roberto_lang';
+
+      let currentLang = 'en';
+      let activePicker = null;
+      let selectedRoute = 'sjo';
+      let selectedPax = '2';
+      let selectedDate = null; // { year, month, day }
+
+      const now = new Date();
+      let calYear = now.getFullYear();
+      let calMonth = now.getMonth();
+
+      const ROUTE_OPTIONS = [
+        {
+          id: 'sjo',
+          code: 'SJO',
+          en: { label: 'SJO Airport ↔ La Fortuna', meta: '~2.5–3 hrs · Round-trip or one-way', full: 'San José Airport (SJO) ↔ La Fortuna' },
+          es: { label: 'Aeropuerto SJO ↔ La Fortuna', meta: '~2.5–3 hrs · Ida o ida y vuelta', full: 'Aeropuerto San José (SJO) ↔ La Fortuna' }
+        },
+        {
+          id: 'lir',
+          code: 'LIR',
+          en: { label: 'Liberia Airport (LIR) ↔ La Fortuna', meta: '~2.5–3 hrs · Scenic Lake Arenal route', full: 'Liberia Airport (LIR) ↔ La Fortuna' },
+          es: { label: 'Aeropuerto Liberia (LIR) ↔ La Fortuna', meta: '~2.5–3 hrs · Ruta escénica Lago Arenal', full: 'Aeropuerto Liberia (LIR) ↔ La Fortuna' }
+        },
+        {
+          id: 'rio',
+          code: 'TOUR',
+          en: { label: 'Rio Celeste & Volcano Tours', meta: 'Private day ride at your own pace', full: 'Rio Celeste & Arenal Volcano Private Tour' },
+          es: { label: 'Tours Río Celeste y Volcán', meta: 'Excursión privada a tu propio ritmo', full: 'Tour Privado Río Celeste y Volcán Arenal' }
+        },
+        {
+          id: 'multi',
+          code: 'LOCAL',
+          en: { label: 'Multi-Day La Fortuna & Beaches', meta: 'Dedicated driver for town, mountains & beaches', full: 'Multi-Day La Fortuna, Mountains & Beaches' },
+          es: { label: 'Varios Días La Fortuna y Playas', meta: 'Chofer privado para pueblo, montañas y playas', full: 'Chofer Privado Varios Días en La Fortuna y Playas' }
+        }
+      ];
+
+      const PAX_OPTIONS = [
+        { id: '1', en: '1 Passenger', es: '1 Pasajero' },
+        { id: '2', en: '2 Passengers', es: '2 Pasajeros' },
+        { id: '3-4', en: '3–4 Passengers', es: '3–4 Pasajeros' },
+        { id: '5-6', en: '5–6 Passengers', es: '5–6 Pasajeros' },
+        { id: '7+', en: '7+ Group / Custom', es: '7+ Grupo / Personalizado' }
+      ];
+
+      const I18N = {
+        en: {
+          nav_sub: 'La Fortuna · Costa Rica',
+          nav_routes: 'Routes',
+          nav_experiences: 'Experiences',
+          nav_host: 'Meet Roberto',
+          nav_reviews: 'Reviews (5.0★)',
+          nav_cta: 'Book Now',
+
+          hero_badge: '5.0 · 31 Verified Google Reviews · La Fortuna',
+          hero_h1: 'Private Transfers &amp; Tours Around <span class="text-celeste">Arenal Volcano</span>',
+          hero_sub: 'Door-to-door SJO airport pickups, Rio Celeste excursions, and reliable multi-day rides around La Fortuna with <strong class="text-basalt font-semibold">Roberto Murillo</strong>.',
+          quote_eyebrow: 'Direct With Roberto',
+          quote_title: 'Quick Transfer Quote',
+          quote_hours_pill: '5AM – 8PM',
+          quote_route_label: 'Route / Service',
+          quote_pax_label: 'Passengers',
+          quote_date_label: 'Date (Optional)',
+          quote_date_any: 'Any date / Flexible',
+          quote_cta: 'Get Instant Quote on WhatsApp',
+          hero_pill_hours: 'Pura Vida · 5:00 AM – 8:00 PM',
+          hero_img_eyebrow: 'Private Local Driver',
+          hero_img_title: 'Arenal Volcano · La Fortuna',
+          inset_tag: 'Day Tours',
+          inset_title: 'Rio Celeste &amp; Private Excursions',
+
+          trust_1: '5.0 ★ Rated on Google (31 Reviews)',
+          trust_2: 'Clean A/C Private Vehicle',
+          trust_3: 'Flexible Comfort &amp; Scenic Stops',
+          trust_4: 'Direct WhatsApp with Roberto',
+
+          routes_eyebrow: 'Airport &amp; Regional Transfers',
+          routes_title: 'Signature Routes &amp; Private Rides',
+          routes_sub: 'Private, unhurried door-to-door transportation between Costa Rica\'s international airports, La Fortuna, and top natural destinations.',
+          r1_badge: 'Most Popular',
+          r1_time: '~2.5 – 3 hrs',
+          r1_title: 'San José Airport (SJO) ↔ La Fortuna',
+          r1_desc: 'Round-trip or one-way private pickup with flight monitoring and flexible comfort, coffee, or scenic photo stops along the way.',
+          r2_time: '~2.5 – 3 hrs',
+          r2_title: 'Liberia Airport (LIR) ↔ La Fortuna',
+          r2_desc: 'Scenic Lake Arenal private transfer straight from Guanacaste Airport to your hotel, resort, or Airbnb in La Fortuna.',
+          r3_tag: 'PRIVATE EXCURSIONS',
+          r3_time: 'Flexible Pace',
+          r3_title: 'Rio Celeste &amp; Volcano Tours',
+          r3_desc: 'Private day rides to Rio Celeste, Arenal viewpoints, natural hot springs, and hanging bridges—explore entirely at your own pace.',
+          r4_tag: 'MULTI-DAY DRIVER',
+          r4_time: 'Custom Schedule',
+          r4_title: 'Multi-Day La Fortuna &amp; Beaches',
+          r4_desc: 'Book Roberto as your dedicated local driver for town rides, restaurants, mountains, and Pacific or Caribbean beach transfers.',
+          route_cta: 'Quote This Route on WhatsApp',
+
+          exp_banner_tag: 'More Than an Airport Ride',
+          exp_banner_title: 'Rio Celeste, Mountains, Beaches &amp; Volcanoes — Explore Costa Rica Without Rush',
+          exp_banner_desc: 'Skip crowded tour buses. Travel privately on your own schedule with a trusted local driver who knows the best stops and viewpoints.',
+          exp_banner_cta: 'Plan Your Private Tour on WhatsApp →',
+          exp_c1_tag: 'SJO &amp; Highlands Corridor',
+          exp_c1_title: 'Flexible Comfort &amp; Photo Stops Along Every Drive',
+          exp_c2_tag: 'Custom Multi-Day Rides',
+          exp_c2_title: 'Mountains, Hidden Miradores &amp; Multi-Day Itineraries',
+
+          host_loc_badge: 'Verified Local Host · La Fortuna',
+          host_eyebrow: 'Meet Your Local Host',
+          host_title: 'Why Travelers Book Roberto 7–8+ Times Across Their Stay',
+          host_p1: 'Based right in La Fortuna, Roberto Murillo treats every airport pickup and day trip with genuine Costa Rican <em>Pura Vida</em> hospitality. Guests consistently highlight his spotless air-conditioned vehicle, punctual arrivals, and calm, safe driving on mountain roads.',
+          host_p2: 'Need a quick coffee stop on the drive from San José, honest local restaurant recommendations around Arenal, or effortless WhatsApp coordination for your entire week? You communicate directly with Roberto from landing to departure.',
+          host_cta_wa: 'Message Roberto on WhatsApp →',
+          host_cta_maps: 'Google Maps ↗',
+          host_cta_fb: 'Facebook ↗',
+
+          rev_eyebrow: '5.0 ★ · 31 Google Reviews',
+          rev_title: 'What Travelers Say About Roberto',
+          rev1_tag: 'SJO ↔ La Fortuna',
+          rev1_text: '"Booked Roberto for our round-trip airport transfers between San José (SJO) and La Fortuna. Always punctual, super smooth mountain drive, and happy to make flexible comfort stops whenever we needed."',
+          rev2_tag: '7–8+ Repeat Rides',
+          rev2_text: '"We used Roberto\'s service 7 to 8 times during our stay in La Fortuna. Spotless car, friendly WhatsApp communication, and safe, reliable pickups every single day of our vacation."',
+          rev3_tag: 'Local Insider',
+          rev3_text: '"Beyond getting us around Arenal safely, Roberto shared amazing local restaurant recommendations and tips that turned our rides into a genuine Pura Vida experience."',
+          rev_verified: 'Verified Google Review Highlight',
+          rev_all_link: 'Read all 31 five-star reviews on Google Maps →',
+
+          footer_host: 'Operated by Roberto Murillo · La Fortuna',
+          footer_about: 'Private airport transfers from San José (SJO) &amp; Liberia (LIR), Rio Celeste tours, and reliable local transportation around Arenal Volcano.',
+          footer_addr_label: 'Base:',
+          footer_hours_label: 'Hours:',
+          footer_hours_val: 'Mon–Sun · 5:00 AM – 8:00 PM',
+          footer_phone_label: 'Phone / WhatsApp:',
+          sticky_sub: 'La Fortuna · 31 Reviews',
+
+          cal_clear: 'Clear',
+          cal_today: 'Today'
+        },
+
+        es: {
+          nav_sub: 'La Fortuna · Costa Rica',
+          nav_routes: 'Rutas',
+          nav_experiences: 'Experiencias',
+          nav_host: 'Conoce a Roberto',
+          nav_reviews: 'Reseñas (5.0★)',
+          nav_cta: 'Reservar',
+
+          hero_badge: '5.0 · 31 Reseñas Verificadas en Google · La Fortuna',
+          hero_h1: 'Traslados Privados y Tours en el <span class="text-celeste">Volcán Arenal</span>',
+          hero_sub: 'Recogidas puerta a puerta en el Aeropuerto SJO, excursiones a Río Celeste y traslados privados en La Fortuna con <strong class="text-basalt font-semibold">Roberto Murillo</strong>.',
+          quote_eyebrow: 'Directo con Roberto',
+          quote_title: 'Cotiza Tu Traslado',
+          quote_hours_pill: '5AM – 8PM',
+          quote_route_label: 'Ruta / Servicio',
+          quote_pax_label: 'Pasajeros',
+          quote_date_label: 'Fecha (Opcional)',
+          quote_date_any: 'Cualquier fecha / Flexible',
+          quote_cta: 'Cotizar por WhatsApp',
+          hero_pill_hours: 'Pura Vida · 5:00 AM – 8:00 PM',
+          hero_img_eyebrow: 'Chofer Local Privado',
+          hero_img_title: 'Volcán Arenal · La Fortuna',
+          inset_tag: 'Tours Privados',
+          inset_title: 'Río Celeste y Excursiones',
+
+          trust_1: '5.0 ★ en Google (31 Reseñas)',
+          trust_2: 'Vehículo Privado Limpio con A/C',
+          trust_3: 'Paradas Flexibles y Escénicas',
+          trust_4: 'WhatsApp Directo con Roberto',
+
+          routes_eyebrow: 'Aeropuertos y Traslados Regionales',
+          routes_title: 'Rutas Principales y Viajes Privados',
+          routes_sub: 'Transporte privado puerta a puerta sin prisas entre los aeropuertos internacionales de Costa Rica, La Fortuna y los mejores destinos naturales.',
+          r1_badge: 'Más Popular',
+          r1_time: '~2.5 – 3 hrs',
+          r1_title: 'Aeropuerto San José (SJO) ↔ La Fortuna',
+          r1_desc: 'Traslado privado ida o ida y vuelta con monitoreo de vuelo y paradas flexibles para café, descanso o fotos en el camino.',
+          r2_time: '~2.5 – 3 hrs',
+          r2_title: 'Aeropuerto Liberia (LIR) ↔ La Fortuna',
+          r2_desc: 'Traslado privado escénico por el Lago Arenal directo desde el Aeropuerto de Guanacaste hasta tu hotel o Airbnb en La Fortuna.',
+          r3_tag: 'EXCURSIONES PRIVADAS',
+          r3_time: 'A Tu Ritmo',
+          r3_title: 'Tours Río Celeste y Volcán',
+          r3_desc: 'Viajes privados de día completo a Río Celeste, miradores del Arenal, aguas termales y puentes colgantes totalmente a tu ritmo.',
+          r4_tag: 'CHOFER VARIOS DÍAS',
+          r4_time: 'Horario Flexible',
+          r4_title: 'Varios Días en La Fortuna y Playas',
+          r4_desc: 'Reserva a Roberto como tu chofer privado para traslados locales, restaurantes, montañas y playas del Pacífico o Caribe.',
+          route_cta: 'Cotizar Esta Ruta por WhatsApp',
+
+          exp_banner_tag: 'Más Que Un Traslado al Aeropuerto',
+          exp_banner_title: 'Río Celeste, Montañas, Playas y Volcanes — Explora Costa Rica Sin Prisas',
+          exp_banner_desc: 'Olvídate de los buses llenos. Viaja en privado con tu propio horario junto a un chofer local de confianza que conoce las mejores paradas.',
+          exp_banner_cta: 'Planificar Tour Privado por WhatsApp →',
+          exp_c1_tag: 'Corredor SJO y Montañas',
+          exp_c1_title: 'Paradas Flexibles de Descanso y Fotos en Cada Viaje',
+          exp_c2_tag: 'Itinerarios a Medida',
+          exp_c2_title: 'Montañas, Miradores Escondidos y Viajes de Varios Días',
+
+          host_loc_badge: 'Anfitrión Local Verificado · La Fortuna',
+          host_eyebrow: 'Conoce a Tu Anfitrión',
+          host_title: 'Por Qué Los Viajeros Reservan con Roberto 7–8+ Veces',
+          host_p1: 'Con base en La Fortuna, Roberto Murillo atiende cada traslado al aeropuerto y tour con auténtica hospitalidad <em>Pura Vida</em>. Sus clientes destacan su vehículo impecable con aire frío, puntualidad y manejo seguro en montaña.',
+          host_p2: '¿Necesitas una parada para café camino desde San José, recomendaciones honestas de restaurantes locales o coordinación rápida por WhatsApp toda la semana? Hablas directo con Roberto de principio a fin.',
+          host_cta_wa: 'Escribir a Roberto por WhatsApp →',
+          host_cta_maps: 'Google Maps ↗',
+          host_cta_fb: 'Facebook ↗',
+
+          rev_eyebrow: '5.0 ★ · 31 Reseñas en Google',
+          rev_title: 'Lo Que Dicen Los Viajeros',
+          rev1_tag: 'SJO ↔ La Fortuna',
+          rev1_text: '"Reservamos con Roberto ida y vuelta entre el Aeropuerto de San José (SJO) y La Fortuna. Siempre puntual, manejo súper suave en montaña y muy flexible para hacer paradas en el camino."',
+          rev2_tag: '7–8+ Viajes Repetidos',
+          rev2_text: '"Usamos el servicio de Roberto entre 7 y 8 veces durante nuestra estadía en La Fortuna. Auto impecable, excelente comunicación por WhatsApp y recogidas puntuales todos los días."',
+          rev3_tag: 'Anfitrión Local',
+          rev3_text: '"Además de llevarnos seguros por todo Arenal, Roberto nos dio recomendaciones increíbles de restaurantes locales que hicieron nuestro viaje una verdadera experiencia Pura Vida."',
+          rev_verified: 'Destacado de Reseña Verificada en Google',
+          rev_all_link: 'Ver las 31 reseñas de 5 estrellas en Google Maps →',
+
+          footer_host: 'Operado por Roberto Murillo · La Fortuna',
+          footer_about: 'Traslados privados desde San José (SJO) y Liberia (LIR), tours a Río Celeste y transporte local confiable alrededor del Volcán Arenal.',
+          footer_addr_label: 'Base:',
+          footer_hours_label: 'Horario:',
+          footer_hours_val: 'Lun–Dom · 5:00 AM – 8:00 PM',
+          footer_phone_label: 'Teléfono / WhatsApp:',
+          sticky_sub: 'La Fortuna · 31 Reseñas',
+
+          cal_clear: 'Limpiar',
+          cal_today: 'Hoy'
+        }
+      };
+
+      const WA_TEMPLATES = {
+        general: {
+          en: "Hello Roberto! I'd like to request a quote for a private transfer or tour in La Fortuna / Arenal.",
+          es: '¡Hola Roberto! Quisiera solicitar una cotización para un traslado privado o tour en La Fortuna / Arenal.'
+        },
+        routes: {
+          sjo: {
+            en: "Hello Roberto! I'd like a quote for a private airport transfer:\n• Route: San José Airport (SJO) ↔ La Fortuna",
+            es: '¡Hola Roberto! Quisiera cotizar un traslado privado de aeropuerto:\n• Ruta: Aeropuerto San José (SJO) ↔ La Fortuna'
+          },
+          lir: {
+            en: "Hello Roberto! I'd like a quote for a private airport transfer:\n• Route: Liberia Airport (LIR) ↔ La Fortuna",
+            es: '¡Hola Roberto! Quisiera cotizar un traslado privado de aeropuerto:\n• Ruta: Aeropuerto Liberia (LIR) ↔ La Fortuna'
+          },
+          rio: {
+            en: "Hello Roberto! I'd like a quote for a private tour:\n• Service: Rio Celeste & Arenal Volcano Private Tour",
+            es: '¡Hola Roberto! Quisiera cotizar un tour privado:\n• Servicio: Tour Privado Río Celeste y Volcán Arenal'
+          },
+          multi: {
+            en: "Hello Roberto! I'd like to inquire about booking you as our private driver for multi-day rides around La Fortuna & beaches.",
+            es: '¡Hola Roberto! Quisiera consultar disponibilidad para reservarte como chofer privado varios días en La Fortuna y playas.'
+          }
+        }
+      };
+
+      function detectInitialLanguage() {
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved === 'en' || saved === 'es') return saved;
+        } catch (_) {}
+
+        try {
+          const navLang = (navigator.language || '').toLowerCase();
+          if (navLang.startsWith('es')) return 'es';
+        } catch (_) {}
+
+        return 'en';
+      }
+
+      function formatWhatsAppMessage(enText, esText, lang) {
+        return lang === 'es' ? esText : enText + '\n\n--- Traducción para Roberto ---\n' + esText;
+      }
+
+      function buildWaUrl(msg) {
+        return WA_BASE + '?text=' + encodeURIComponent(msg);
+      }
+
+      function formatSelectedDate(lang) {
+        if (!selectedDate) return I18N[lang].quote_date_any;
+        const d = new Date(selectedDate.year, selectedDate.month, selectedDate.day);
+        return d.toLocaleDateString(lang === 'es' ? 'es-CR' : 'en-US', {
+          month: 'short',
+          day: 'numeric',
+          year: 'numeric'
+        });
+      }
+
+      function updateStaticWaLinks() {
+        document.querySelectorAll('[data-wa-type]').forEach(function (el) {
+          const type = el.getAttribute('data-wa-type');
+          let pair = WA_TEMPLATES.general;
+          if (type === 'route') {
+            pair = WA_TEMPLATES.routes[el.getAttribute('data-wa-key')] || WA_TEMPLATES.general;
+          }
+          el.setAttribute('href', buildWaUrl(formatWhatsAppMessage(pair.en, pair.es, currentLang)));
+        });
+      }
+
+      function renderRoutePicker() {
+        const current = ROUTE_OPTIONS.find(function (o) { return o.id === selectedRoute; }) || ROUTE_OPTIONS[0];
+        document.getElementById('route-display-code').textContent = current.code;
+        document.getElementById('route-display-text').textContent = current[currentLang].label;
+
+        const container = document.getElementById('route-options');
+        container.innerHTML = ROUTE_OPTIONS.map(function (opt) {
+          const active = opt.id === selectedRoute;
+          return (
+            '<button type="button" role="option" aria-selected="' + active + '" onclick="ArenalApp.selectRoute(\'' + opt.id + '\')" class="w-full flex items-center justify-between gap-3 px-4 py-3 rounded-2xl border text-left transition ' + (active ? 'bg-celeste-tint border-celeste' : 'border-slate-200 hover:bg-mist') + '">' +
+              '<span class="flex items-center gap-3 min-w-0">' +
+                '<span class="min-w-[48px] text-center px-2 py-1 rounded-lg bg-basalt text-celeste-vivid text-[10px] font-bold tracking-wider shrink-0">' + opt.code + '</span>' +
+                '<span class="flex flex-col min-w-0">' +
+                  '<span class="text-sm font-bold text-basalt leading-tight">' + opt[currentLang].label + '</span>' +
+                  '<span class="text-xs text-basalt-slate/70 mt-0.5">' + opt[currentLang].meta + '</span>' +
+                '</span>' +
+              '</span>' +
+              '<span class="w-5 h-5 rounded-full inline-flex items-center justify-center bg-celeste text-white shrink-0 ' + (active ? 'opacity-100' : 'opacity-0') + '">' +
+                '<svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>' +
+              '</span>' +
+            '</button>'
+          );
+        }).join('');
+      }
+
+      function renderPaxPicker() {
+        const current = PAX_OPTIONS.find(function (o) { return o.id === selectedPax; }) || PAX_OPTIONS[1];
+        document.getElementById('pax-display-text').textContent = current[currentLang];
+
+        const container = document.getElementById('pax-options');
+        container.innerHTML = PAX_OPTIONS.map(function (opt) {
+          const active = opt.id === selectedPax;
+          return (
+            '<button type="button" role="option" aria-selected="' + active + '" onclick="ArenalApp.selectPax(\'' + opt.id + '\')" class="w-full flex items-center justify-between gap-3 px-4 py-3 rounded-2xl border text-left transition ' + (active ? 'bg-celeste-tint border-celeste' : 'border-slate-200 hover:bg-mist') + '">' +
+              '<span class="text-sm font-bold text-basalt">' + opt[currentLang] + '</span>' +
+              '<span class="w-5 h-5 rounded-full inline-flex items-center justify-center bg-celeste text-white shrink-0 ' + (active ? 'opacity-100' : 'opacity-0') + '">' +
+                '<svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>' +
+              '</span>' +
+            '</button>'
+          );
+        }).join('');
+      }
+
+      function renderCalendar() {
+        const displayEl = document.getElementById('date-display-text');
+        displayEl.textContent = formatSelectedDate(currentLang);
+        displayEl.className = selectedDate
+          ? 'text-sm font-semibold text-basalt truncate'
+          : 'text-sm font-semibold text-basalt-slate/75 truncate';
+
+        const monthDate = new Date(calYear, calMonth, 1);
+        document.getElementById('cal-month-label').textContent = monthDate.toLocaleDateString(
+          currentLang === 'es' ? 'es-CR' : 'en-US',
+          { month: 'long', year: 'numeric' }
+        );
+
+        const weekdays = currentLang === 'es'
+          ? ['Do', 'Lu', 'Ma', 'Mi', 'Ju', 'Vi', 'Sá']
+          : ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'];
+        document.getElementById('cal-weekdays').innerHTML = weekdays.map(function (d) {
+          return '<span>' + d + '</span>';
+        }).join('');
+
+        const firstDay = new Date(calYear, calMonth, 1).getDay();
+        const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
+        const today = new Date();
+        const todayStart = new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime();
+
+        let html = '';
+        for (let i = 0; i < firstDay; i++) {
+          html += '<span></span>';
+        }
+
+        for (let day = 1; day <= daysInMonth; day++) {
+          const cellTime = new Date(calYear, calMonth, day).getTime();
+          const isPast = cellTime < todayStart;
+          const isToday = cellTime === todayStart;
+          const isSelected = selectedDate &&
+            selectedDate.year === calYear &&
+            selectedDate.month === calMonth &&
+            selectedDate.day === day;
+
+          let cls = 'h-10 rounded-xl text-xs font-bold transition flex items-center justify-center ';
+          if (isPast) {
+            cls += 'text-slate-300 cursor-not-allowed';
+          } else if (isSelected) {
+            cls += 'bg-celeste text-white shadow-sm';
+          } else if (isToday) {
+            cls += 'bg-celeste-tint text-celeste-dark ring-1 ring-celeste';
+          } else {
+            cls += 'text-basalt hover:bg-mist';
+          }
+
+          html += '<button type="button" ' + (isPast ? 'disabled' : 'onclick="ArenalApp.pickDate(' + calYear + ',' + calMonth + ',' + day + ')"') + ' class="' + cls + '">' + day + '</button>';
+        }
+
+        document.getElementById('cal-days').innerHTML = html;
+      }
+
+      function closeAllPickers(restoreFocus) {
+        const prev = activePicker;
+        ['route', 'pax', 'date'].forEach(function (name) {
+          const sheet = document.getElementById('sm-' + name + '-sheet');
+          const trigger = document.getElementById('trigger-' + name);
+          if (sheet) sheet.classList.remove('is-open');
+          if (trigger) trigger.setAttribute('aria-expanded', 'false');
+        });
+        const backdrop = document.getElementById('sm-overlay-backdrop');
+        if (backdrop) backdrop.classList.remove('is-open');
+        document.body.classList.remove('overflow-hidden');
+        activePicker = null;
+
+        if (restoreFocus && prev) {
+          const t = document.getElementById('trigger-' + prev);
+          if (t) t.focus();
+        }
+      }
+
+      function openPicker(name) {
+        if (activePicker === name) {
+          closeAllPickers(true);
+          return;
+        }
+        closeAllPickers(false);
+
+        const sheet = document.getElementById('sm-' + name + '-sheet');
+        const trigger = document.getElementById('trigger-' + name);
+        const backdrop = document.getElementById('sm-overlay-backdrop');
+        if (!sheet || !trigger || !backdrop) return;
+
+        backdrop.classList.add('is-open');
+        sheet.classList.add('is-open');
+        trigger.setAttribute('aria-expanded', 'true');
+        document.body.classList.add('overflow-hidden');
+        activePicker = name;
+      }
+
+      function setLanguage(lang, persist) {
+        if (!I18N[lang]) return;
+        currentLang = lang;
+        document.documentElement.lang = lang;
+
+        if (persist) {
+          try { localStorage.setItem(STORAGE_KEY, lang); } catch (_) {}
+        }
+
+        const dict = I18N[lang];
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key] !== undefined) el.innerHTML = dict[key];
+        });
+
+        const enBtn = document.getElementById('btn-lang-en');
+        const esBtn = document.getElementById('btn-lang-es');
+        if (lang === 'en') {
+          enBtn.className = 'px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-bold tracking-wide transition-colors bg-basalt text-white';
+          esBtn.className = 'px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-bold tracking-wide transition-colors text-basalt-slate hover:text-basalt';
+        } else {
+          esBtn.className = 'px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-bold tracking-wide transition-colors bg-basalt text-white';
+          enBtn.className = 'px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-bold tracking-wide transition-colors text-basalt-slate hover:text-basalt';
+        }
+        enBtn.setAttribute('aria-pressed', String(lang === 'en'));
+        esBtn.setAttribute('aria-pressed', String(lang === 'es'));
+
+        renderRoutePicker();
+        renderPaxPicker();
+        renderCalendar();
+        updateStaticWaLinks();
+      }
+
+      function init() {
+        const yearEl = document.getElementById('year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+        setLanguage(detectInitialLanguage(), false);
+
+        const form = document.getElementById('quick-quote-form');
+        if (form) {
+          form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            closeAllPickers(false);
+
+            const routeObj = ROUTE_OPTIONS.find(function (o) { return o.id === selectedRoute; }) || ROUTE_OPTIONS[0];
+            const paxObj = PAX_OPTIONS.find(function (o) { return o.id === selectedPax; }) || PAX_OPTIONS[1];
+            const dateEn = formatSelectedDate('en');
+            const dateEs = formatSelectedDate('es');
+
+            const enText =
+              "Hello Roberto! I'd like a quote for a private transfer:\n" +
+              '• Route / Service: ' + routeObj.en.full + '\n' +
+              '• Passengers: ' + paxObj.en + '\n' +
+              '• Date: ' + dateEn;
+
+            const esText =
+              '¡Hola Roberto! Quisiera cotizar un traslado privado:\n' +
+              '• Ruta / Servicio: ' + routeObj.es.full + '\n' +
+              '• Pasajeros: ' + paxObj.es + '\n' +
+              '• Fecha: ' + dateEs;
+
+            window.open(buildWaUrl(formatWhatsAppMessage(enText, esText, currentLang)), '_blank', 'noopener,noreferrer');
+          });
+        }
+
+        const backdrop = document.getElementById('sm-overlay-backdrop');
+        if (backdrop) {
+          backdrop.addEventListener('click', function () { closeAllPickers(true); });
+        }
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && activePicker) {
+            e.preventDefault();
+            closeAllPickers(true);
+          }
+        });
+
+        document.querySelectorAll('[data-media-guard]').forEach(function (el) {
+          el.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+          el.addEventListener('dragstart', function (e) { e.preventDefault(); });
+        });
+      }
+
+      document.addEventListener('DOMContentLoaded', init);
+
+      return {
+        setLanguage: setLanguage,
+        openPicker: openPicker,
+        closeAllPickers: function () { closeAllPickers(true); },
+        selectRoute: function (id) {
+          selectedRoute = id;
+          renderRoutePicker();
+          closeAllPickers(true);
+        },
+        selectPax: function (id) {
+          selectedPax = id;
+          renderPaxPicker();
+          closeAllPickers(true);
+        },
+        shiftMonth: function (delta) {
+          calMonth += delta;
+          if (calMonth < 0) { calMonth = 11; calYear -= 1; }
+          if (calMonth > 11) { calMonth = 0; calYear += 1; }
+          renderCalendar();
+        },
+        pickDate: function (y, m, d) {
+          selectedDate = { year: y, month: m, day: d };
+          renderCalendar();
+          closeAllPickers(true);
+        },
+        clearDate: function () {
+          selectedDate = null;
+          renderCalendar();
+          closeAllPickers(true);
+        },
+        selectToday: function () {
+          const t = new Date();
+          calYear = t.getFullYear();
+          calMonth = t.getMonth();
+          selectedDate = { year: calYear, month: calMonth, day: t.getDate() };
+          renderCalendar();
+          closeAllPickers(true);
+        }
+      };
+    })();
+  </script>
+</body>
+</html>
